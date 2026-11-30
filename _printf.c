@@ -36,9 +36,13 @@ int _printf(const char *format, ...)
 			case '%':
 				_putchar('%');
 				print_counter++;
+				_putchar('%');
+				print_counter++;
 				break;
 			
 			default:
+				_putchar('%');
+				print_counter++;
 				break;
 			}
 			i++;
