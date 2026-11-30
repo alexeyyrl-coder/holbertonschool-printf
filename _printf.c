@@ -14,8 +14,9 @@ int _printf(const char *format, ...)
 {
 	int i;
 	va_list argc;
-	va_start(argc, format);
 	int print_counter = 0;
+
+	va_start(argc, format);
 
 	for (i = 0; format[i] != '\0'; i++)
 	{
@@ -42,8 +43,10 @@ int _printf(const char *format, ...)
 			i++;
 		}
 		else
+		{
 			_putchar(format[i]);
 			print_counter++;
+		}
 	}
 
 	va_end(argc);
