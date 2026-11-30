@@ -7,7 +7,7 @@
 int var_detect(char c)
 {
 	int i;
-	char *ident = "dicspux";
+	char *ident = "dicspux%";
 
 	for (i = 0; ident[i]; i++)
 	{
