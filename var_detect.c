@@ -1,16 +1,19 @@
 #include "main.h"
-
-int var_detect(char c) // On renvoie 1 ou 0 en dépent du char en paramètre.
+/**
+ * var_detect - detecte decimalium.
+ * @c: - counte of putchar
+ * Return: Always counter (Success)
+ */
+int var_detect(char c)
 {
 	int i;
-	char *ident = "dicspux"; // ici les possible paramètre après un '%'. 
-							 // exemple : %d qui prend un int.
+	char *ident = "dicspux";
 
-	for (i = 0; ident[i]; i++) // pour chaque char de ident (donc les possible paramètre)
+	for (i = 0; ident[i]; i++)
 	{
-		if (ident[i] == c)     // si la lettre correspond a une des lettre de ident on return 1.
+		if (ident[i] == c)
 			return (1);
 	}
 
-	return (0); // sinon on return 0.
+	return (0);
 }
