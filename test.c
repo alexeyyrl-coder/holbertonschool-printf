@@ -1,6 +1,6 @@
 #include "main.h"
 
-int main(void)
+int test(void)
 {
 	char* zizz = {"voici une char hahaha"};
 	char K = 'K';
