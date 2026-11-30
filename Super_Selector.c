@@ -77,7 +77,7 @@ int char_detector(va_list take, int counter)
 int string_detector(va_list take, int counter)
 {
 	char *bzbz;
-	char *nill = {"(null)"}
+	char *nill = {"(null)"};
 	int i;
 
 	bzbz = va_arg(take, char*);
