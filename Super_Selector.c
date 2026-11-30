@@ -59,12 +59,11 @@ int char_detector(va_list take, int counter)
 	char biz;
 
 	biz = va_arg(take, int);
-	if (biz != '\0')
-	{
-		_putchar(biz);
-		counter++;
-	}
-	
+
+	_putchar(biz);
+	counter++;
+
+
 
 	return (counter);
 }
