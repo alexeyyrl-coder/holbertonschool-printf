@@ -20,6 +20,7 @@ int decimal_detect(va_list take, int counter)
 	if (num < 0)
 	{
 		_putchar('-');
+		counter++;
 		num = -num;
 	}
 
@@ -58,9 +59,9 @@ int char_detector(va_list take, int counter)
 	char biz;
 
 	biz = va_arg(take, int);
-	_putchar(biz);
 	if (biz != '\0')
 	{
+		_putchar(biz);
 		counter++;
 	}
 	
