@@ -33,6 +33,8 @@ int _printf(const char *format, ...)
 			case 'c':
 				print_counter = char_detector(argc, print_counter);
 				break;
+			case ' ':
+			case '\0':
 			case '%':
 				_putchar('%');
 				print_counter++;
