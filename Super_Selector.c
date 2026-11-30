@@ -83,12 +83,7 @@ int string_detector(va_list take, int counter)
 	bzbz = va_arg(take, char*);
 	if (bzbz == NULL)
 	{
-		for (i = 0; nill[i] != '\0'; i++)
-		{
-			_putchar(nill[i]);
-		}
-		
-		return (counter);
+		bzbz = nill;
 	}
 
 
