@@ -22,8 +22,8 @@ int _printf(const char *format, ...)
 	{
 		if (format[i] == '%' && format[i + 1] == '\0')
 		{
-			return (-1);
 			va_end(argc);
+			return (-1);
 		}
 
 		if ((format[i] == '%') && var_detect(format[i + 1]))
@@ -31,6 +31,7 @@ int _printf(const char *format, ...)
 			
 			switch (format[i + 1])
 			{
+			case 'i':
 			case 'd':
 				print_counter = decimal_detect(argc, print_counter);
 				break;

@@ -2,12 +2,12 @@
 /**
  * var_detect - detecte decimalium.
  * @c: - counte of putchar
- * Return: Always counter (Success) , save pux
+ * Return: Always counter (Success) , save 
  */
 int var_detect(char c)
 {
 	int i;
-	char *ident = "dics%";
+	char *ident = "dicspux%";
 
 	for (i = 0; ident[i]; i++)
 	{

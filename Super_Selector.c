@@ -96,3 +96,25 @@ int string_detector(va_list take, int counter)
 	return (counter);
 
 }
+
+/**
+ * unisigne_detector - detecte decimalium.
+ * @take: - take variable of item.
+ * @counter: - counte of putchar
+ * Return: Always counter (Success)
+ */
+int unisigne_detector(va_list take, int counter)
+{
+
+}
+
+/**
+ * unisigne_detector - detecte decimalium.
+ * @take: - take variable of item.
+ * @counter: - counte of putchar
+ * Return: Always counter (Success)
+ */
+int octal_detector(va_list take, int counter)
+{
+
+}
