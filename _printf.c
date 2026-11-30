@@ -25,16 +25,17 @@ int _printf(const char *format, ...)
 			switch (format[i + 1])
 			{
 			case 'd':
-				decimal_detect(argc, print_counter);
+				print_counter = decimal_detect(argc, print_counter);
 				break;
 			case 's':
-				string_detector(argc, print_counter);
+				print_counter = string_detector(argc, print_counter);
 				break;
 			case 'c':
-				char_detector(argc, print_counter);
+				print_counter = char_detector(argc, print_counter);
 				break;
 			case '%':
 				_putchar('%');
+				print_counter++;
 				break;
 			
 			default:
@@ -50,5 +51,5 @@ int _printf(const char *format, ...)
 	}
 
 	va_end(argc);
-	return (0);
+	return (print_counter);
 }
