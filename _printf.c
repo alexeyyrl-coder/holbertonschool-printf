@@ -23,6 +23,7 @@ int _printf(const char *format, ...)
 		if (format[i] == '%' && format[i + 1] == '\0')
 		{
 			return (-1);
+			va_end(argc);
 		}
 
 		if ((format[i] == '%') && var_detect(format[i + 1]))
